@@ -1,5 +1,7 @@
 # Antigravity 从入门到项目实践 - 代码清单
 
+[English](README.md) | [日本語](README.ja.md) | 简体中文 | [繁體中文](README.zh-TW.md) | [Deutsch](README.de.md) | [Español](README.es.md)
+
 ## 关于本书
 
 补全工具帮你写代码，agent 平台替你干活：它接受一个完整任务，自己拆解、自己执行、自己检查，最后交给你一件可验收的活。本书围绕 Google Antigravity 的这条 agent 工作路径展开，四卷 20 章把平台认知、执行模型、工程化入口与项目实践逐段做成可复现、可验收的工程：每章至少一件可复现交付物（对照表、决策卡、清单、SOP、脚本），卷四用一个真实的 Next.js 项目——身份平台的「租户级权限审计+合规报表」纵切模块——把 CLI 与 IDE 扩展双入口全链路各走一遍。
