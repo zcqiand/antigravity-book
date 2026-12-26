@@ -1,0 +1,1 @@
+C:\Users\Administrator\AppData\Local\agy\bin\agy.exe --version

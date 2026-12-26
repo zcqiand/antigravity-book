@@ -1,0 +1,1 @@
+C:/Users/Administrator/AppData/Local/agy/bin/agy.exe -p "$(cat prompts/prompt-v2.txt)" --dangerously-skip-permissions

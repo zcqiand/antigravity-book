@@ -1,0 +1,1 @@
+agy -p "<任务提示词>" --dangerously-skip-permissions

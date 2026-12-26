@@ -1,0 +1,82 @@
+[
+  {
+    "title": "代码清单2-1: 官方 PowerShell 安装命令",
+    "lang": "powershell",
+    "chapter_file": "chapter-002.md",
+    "line": 45,
+    "extracted_file": "src\\代码清单2-1_ 官方 PowerShell 安装命令.ps1",
+    "source": null
+  },
+  {
+    "title": "代码清单2-2: 验证 CLI 版本",
+    "lang": "powershell",
+    "chapter_file": "chapter-002.md",
+    "line": 55,
+    "extracted_file": "src\\代码清单2-2_ 验证 CLI 版本.ps1",
+    "source": null
+  },
+  {
+    "title": "代码清单2-3: 安装 VS Code 扩展",
+    "lang": "powershell",
+    "chapter_file": "chapter-002.md",
+    "line": 65,
+    "extracted_file": "src\\代码清单2-3_ 安装 VS Code 扩展.ps1",
+    "source": null
+  },
+  {
+    "title": "代码清单3-1: headless 单轮执行的命令形态",
+    "lang": "powershell",
+    "chapter_file": "chapter-003.md",
+    "line": 21,
+    "extracted_file": "src\\代码清单3-1_ headless 单轮执行的命令形态.ps1",
+    "source": null
+  },
+  {
+    "title": "代码清单4-1: CLI 腿真跑的命令形态",
+    "lang": "bash",
+    "chapter_file": "chapter-004.md",
+    "line": 29,
+    "extracted_file": "src\\代码清单4-1_ CLI 腿真跑的命令形态.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单5-2: 只读挂载验证的命令形态",
+    "lang": "bash",
+    "chapter_file": "chapter-005.md",
+    "line": 40,
+    "extracted_file": "src\\代码清单5-2_ 只读挂载验证的命令形态.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单12-1: 默认侧 headless 只读轻跑命令",
+    "lang": "bash",
+    "chapter_file": "chapter-012.md",
+    "line": 43,
+    "extracted_file": "src\\代码清单12-1_ 默认侧 headless 只读轻跑命令.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单15-1: 巡检链脚本核心段（lab/ch15/patrol_chain.ps1 节录，头部注释略）",
+    "lang": "powershell",
+    "chapter_file": "chapter-015.md",
+    "line": 21,
+    "extracted_file": "src\\代码清单15-1_ 巡检链脚本核心段（lab_ch15_patrol_chain.ps1 节录，头部注释略）.ps1",
+    "source": null
+  },
+  {
+    "title": "代码清单15-3: 批处理单轮驱动核心段（lab/ch15/turbo_batch_demo.ps1 节录，注释与提示文案有删；本机未启用真跑）",
+    "lang": "powershell",
+    "chapter_file": "chapter-015.md",
+    "line": 105,
+    "extracted_file": "src\\代码清单15-3_ 批处理单轮驱动核心段（lab_ch15_turbo_batch_demo.ps1 节录，注释与提示文案有删；本机未启用真跑）.ps1",
+    "source": null
+  },
+  {
+    "title": "代码清单19-1: 静态巡检脚本种子段节选（lab/ch19/inspect_static.py 节录，注释有删）",
+    "lang": "python",
+    "chapter_file": "chapter-019.md",
+    "line": 21,
+    "extracted_file": "src\\代码清单19-1_ 静态巡检脚本种子段节选（lab_ch19_inspect_static.py 节录，注释有删）.py",
+    "source": null
+  }
+]

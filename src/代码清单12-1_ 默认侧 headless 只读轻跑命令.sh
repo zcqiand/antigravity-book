@@ -1,0 +1,1 @@
+MSYS2_ARG_CONV_EXCL='*' "C:/Users/Administrator/AppData/Local/agy/bin/agy.exe" -p "$(cat prompts/prompt-readonly.txt)" --print-timeout 300s > run1-stdout.txt 2> run1-stderr.txt
